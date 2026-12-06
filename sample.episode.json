@@ -1,0 +1,67 @@
+{
+  "schema": "aerolearn.episode/1",
+  "id": "36349f84-e389-4a4b-ad4d-af89d63e2afa",
+  "createdAt": "2026-12-06T07:28:23.366Z",
+  "procedure": {
+    "name": "SAMPLE — filter cartridge replacement (illustrative only)",
+    "taskId": "SAMPLE-WO-000",
+    "sourceManual": "SAMPLE task card",
+    "manualRevision": "SAMPLE Rev 0",
+    "system": "SAMPLE ground support cart",
+    "risk": "standard"
+  },
+  "recorder": {
+    "name": "SAMPLE",
+    "role": "demo recorder",
+    "yearsOnType": 0,
+    "date": "2026-12-06",
+    "location": "demo"
+  },
+  "steps": [
+    {
+      "id": "c12b2bb5-14be-4a62-a7b9-174de80b30e3",
+      "title": "SAMPLE — Verify the work area is safe",
+      "manualSays": "SAMPLE: isolate and tag per site procedure.",
+      "actualPractice": "SAMPLE: the card omits checking the tag number against the work order.",
+      "confidence": 5,
+      "gotcha": true,
+      "media": [],
+      "branches": []
+    },
+    {
+      "id": "f00316f9-b562-4e97-a5fc-0407fa1fcdb7",
+      "title": "SAMPLE — Remove the access cover",
+      "manualSays": "SAMPLE: remove four fasteners.",
+      "actualPractice": "SAMPLE: one fastener is a quarter-turn, not a screw.",
+      "confidence": 4,
+      "gotcha": false,
+      "media": [],
+      "branches": []
+    },
+    {
+      "id": "9dca43d8-940b-4bd9-95be-34828555f383",
+      "title": "SAMPLE — Replace the cartridge",
+      "manualSays": "SAMPLE: seat the new cartridge until flush.",
+      "actualPractice": "SAMPLE: it seats with a click you feel, not a mark on the housing.",
+      "confidence": 2,
+      "gotcha": false,
+      "media": [],
+      "branches": []
+    },
+    {
+      "id": "40611c7a-84a8-49e4-b1ab-561213469999",
+      "title": "SAMPLE — Restore and verify",
+      "manualSays": "SAMPLE: remove lockout, restore power, verify operation.",
+      "actualPractice": "",
+      "confidence": 3,
+      "gotcha": false,
+      "media": [],
+      "branches": []
+    }
+  ],
+  "notes": "Placeholder episode. Replace every step with a real task before running the protocol.",
+  "integrity": {
+    "algorithm": "sha256",
+    "hash": "dcf896840bdad76f9c75122297205d92b0c579470b43f8ba5e1bdf0965ff02a7"
+  }
+}

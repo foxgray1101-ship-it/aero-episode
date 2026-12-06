@@ -1,0 +1,13 @@
+{
+  "name": "procedure-episode",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A knowledge-capture instrument: record how work is actually done, then measure whether a naive follower can do it from the record alone.",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node test/episode.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
